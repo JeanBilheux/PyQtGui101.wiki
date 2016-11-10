@@ -9,3 +9,11 @@ Libraries used
 * matplotlib
 * pillow
 
+Let's get started
+
+1. clone the base empty project
+2. presentation of folder structure
+3. design interface
+4. connect widgets
+5. personalize matplotlib
+6. implement widgets
