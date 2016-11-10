@@ -12,7 +12,7 @@ Libraries used
 Let's get started
 
 1. [Clone the base empty project](https://github.com/JeanBilheux/PyQtGui101/wiki/1.-Clone-the-base-empty-project)
-2. design interface
+2. [Design interface](https://github.com/JeanBilheux/PyQtGui101/wiki/2.-Design-interface)
 3. connect widgets
 4. personalize matplotlib
 5. implement widgets
