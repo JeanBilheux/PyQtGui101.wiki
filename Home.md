@@ -11,7 +11,7 @@ Libraries used
 
 Let's get started
 
-1. clone the base empty project
+1. [Clone the base empty project](https://github.com/JeanBilheux/PyQtGui101/wiki/1.-Clone-the-base-empty-project)
 2. design interface
 3. connect widgets
 4. personalize matplotlib
