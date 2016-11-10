@@ -12,8 +12,7 @@ Libraries used
 Let's get started
 
 1. clone the base empty project
-2. presentation of folder structure
-3. design interface
-4. connect widgets
-5. personalize matplotlib
-6. implement widgets
+2. design interface
+3. connect widgets
+4. personalize matplotlib
+5. implement widgets
