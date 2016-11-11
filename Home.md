@@ -2,6 +2,8 @@ During that training, I will use the following tools
 
 * [wingIDE](https://wingware.com/)
 * QtCreator from [Qt 5.0](https://www.qt.io/download-open-source/)
+* python 2.7
+* pyqt4
 
 Libraries used
 
