@@ -1,6 +1,6 @@
 First check the requirements
 
- * [Requirements](https://github.com/JeanBilheux/PyQtGui101/wiki/1.-Clone-the-base-empty-project)
+ * [Requirements and setup](https://github.com/JeanBilheux/PyQtGui101/wiki/1.-Clone-the-base-empty-project)
 
 Let's get started
 
