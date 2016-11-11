@@ -1,15 +1,6 @@
-During that training, I will use the following tools
+First check the requirements
 
-* [wingIDE](https://wingware.com/)
-* QtCreator from [Qt 5.0](https://www.qt.io/download-open-source/)
-* python 2.7
-* pyqt4
-
-Libraries used
-
-* numpy
-* matplotlib
-* pillow
+0. [Requirements](https://github.com/JeanBilheux/PyQtGui101/wiki/1.-Clone-the-base-empty-project)
 
 Let's get started
 
